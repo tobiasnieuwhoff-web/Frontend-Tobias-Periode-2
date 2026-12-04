@@ -1,0 +1,38 @@
+.navbar {
+    background-color: black;
+    height: 60px;
+}
+.hero {
+    height: calc(100vh - 60px);
+    width: 100%;
+    background-image: url("nature.avif");
+    background-position: center center;
+    background-size: cover;
+} 
+.hero2 { 
+    height: calc(100vh - 60px);
+    width: 100%;
+    background-image: url("vogel.avif");
+    background-position: center center;
+    background-size: cover;
+}
+.hero3 { 
+    height: 100vh;
+    width: 100%;
+    background-image: url("vogel.avif");
+    background-position: center center;
+    background-size: cover;
+}
+
+.hero-card {
+    height: 150px;
+    width: 300px;
+    right: 60px;
+    bottom: 60px;
+}
+.hero-card2 {
+    height: 150px;
+    width: 300px;
+    right: 1100px;
+    top: 320px;
+}
