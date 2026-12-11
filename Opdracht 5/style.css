@@ -1,0 +1,37 @@
+.scrollwith {
+    position:fixed;
+}
+
+.container {
+    width: 800px;
+    display: flex;
+    justify-content: center;
+    height: 1900px;
+}
+
+.container > div {
+    width: 290px;
+    height: 300px;
+}
+
+.card {
+    width: 200px;
+
+}
+
+.div-stick {
+    position:sticky;
+    top:1px;
+    margin-top: 500px;
+    margin-left: 90px;
+}
+
+.div-right {
+    top:800px;
+    left:30px
+}
+
+.div-bottomright {
+    align-self:flex-end;
+    justify-self: flex-end;
+}
